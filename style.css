@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  list-style: none;
+  text-decoration: none;
+  font-family: arial;
+}
+.container {
+  width: 1140px;
+  padding: 0 15px;
+  margin: auto;
+  min-height: 50px;
+}
+body {
+  background-color: #151515;
+}
+
+/* navbar */
+.navbar { 
+  background-color: #282828;
+}
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav-link {
+  font-size: 20px;
+  font-weight: 700;
+}
+.fa-magnifying-glass, .fa-bag-shopping {
+  font-size: 20px;
+  margin-left: 20px;
+}
+/* navbar end */
+
+/* header */
+.header {
+  background-image: url(./img/header-bg.png);
+  height: 635px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 38px;
+}
+.header h1 {
+  font-size: 100px;
+  font-weight: 700;
+}
+.header-link {
+  font-size: 20px;
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  padding: 13px 14px;
+  text-transform: uppercase;
+}
+.fa-arrow-up-right-from-square {
+  color: black;
+}
+/* header end */
+
+/* airpods */
+.airpods {
+  margin-bottom: 50px;
+}
+.airpods-content {
+  display: flex;
+  gap: 30px;
+}
+.airpods-content2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.airpods-text{
+  font-size: 22px;
+  margin-top: 33px;
+}
+.airpods-content3 p {
+  width: 333px;
+}
+.text-right {
+  text-align: right;
+}
+/* airpods end */
+
+
+/* phone */
+.phone-content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 55px;
+}
+.phone-card {
+  width: 255px;
+  background-color: white;
+  padding: 15px 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  align-items: center;
+  gap: 10px;
+}
+.phone-card h3 {
+  font-size: 20px;
+  color: black;
+}
+.phone-card p {
+  font-size: 14px;
+  color: black;
+  text-transform: uppercase;
+}
+.phone-card button {
+  padding: 7px 57px;
+  background-color: #151515;
+  border: none;
+  margin-top: 10px;
+}
+/* phone end */
+
+/* footer */
+.footer {
+  background-color: #282828;
+  padding: 80px 0;
+}
+.footer-right {
+  display: flex;
+  gap: 30px;
+}
+/* footer end */
